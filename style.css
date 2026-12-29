@@ -29,6 +29,7 @@ body{
     padding: 10px;
     display: flex;
     align-items: center;
+    gap: 20px;
     justify-content: space-between;
 }
 
@@ -44,6 +45,7 @@ body{
 
 hr{
     border: 1px solid gray;
+    width: 100%;
 }
 
 #main{
